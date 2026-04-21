@@ -14,13 +14,11 @@ export function TransitionRoadmapSection() {
           <SectionHeading className="items-start text-left">
             <SectionHeadingTagline>План перехода</SectionHeadingTagline>
             <SectionHeadingTitle>
-              Не пытайтесь поменять профессию за один прыжок
+              Не пытайтесь сменить профессию за один прыжок
             </SectionHeadingTitle>
             <SectionHeadingBody>
-              Рабочий переход обычно выглядит спокойнее, чем кажется. Сначала вы
-              выбираете конкретную роль, потом собираете мост из прошлого опыта,
-              закрываете самые важные gaps и только после этого идёте в рынок
-              короткими итерациями.
+              Рабочий переход обычно собирается в четыре шага, роль, мост из
+              прошлого опыта, точечные gaps и выход в рынок.
             </SectionHeadingBody>
           </SectionHeading>
         </div>

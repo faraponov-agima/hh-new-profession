@@ -13,13 +13,11 @@ export function CTA8() {
           <div className="flex w-full flex-col items-start gap-6 lg:w-1/2 lg:px-10 lg:py-8">
             <SectionHeading>
               <SectionHeadingTitle>
-                Соберите свой переход в новую профессию в понятный план
+                Соберите переход в рабочий план
               </SectionHeadingTitle>
               <SectionHeadingBody>
-                Возьмите чек-лист, выберите 1-2 реальные роли, посмотрите
-                вакансии на hh.ru и проверьте, какой маршрут можно начать уже в
-                ближайшие недели, без лишней драматизации и бесконечной
-                подготовки.
+                Возьмите чек-лист, выберите 1-2 роли и проверьте, какой маршрут
+                можно начать уже сейчас.
               </SectionHeadingBody>
             </SectionHeading>
 

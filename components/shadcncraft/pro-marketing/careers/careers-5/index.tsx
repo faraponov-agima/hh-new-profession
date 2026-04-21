@@ -25,11 +25,10 @@ export function Careers5() {
         <div className="w-full max-w-3xl max-lg:mx-auto lg:max-w-xs">
           <SectionHeading className="items-center text-center lg:items-start lg:text-left">
             <SectionHeadingTagline>Возможные роли</SectionHeadingTagline>
-            <SectionHeadingTitle>Не одна новая профессия, а несколько реалистичных входов</SectionHeadingTitle>
+            <SectionHeadingTitle>Реалистичные роли для старта</SectionHeadingTitle>
             <SectionHeadingBody>
-              Хороший переход часто начинается не с идеальной роли мечты, а с
-              понятного следующего шага. Ниже несколько направлений, в которые
-              люди часто переходят из смежного опыта через hh.ru.
+              Не одна профессия мечты, а несколько понятных входов, которые
+              можно быстро проверить через hh.ru.
             </SectionHeadingBody>
           </SectionHeading>
         </div>
@@ -90,55 +89,44 @@ const careersData = [
     id: 1,
     badge: "Аналитика",
     title: "Junior / middle аналитик",
-    description: "Частый вход для тех, у кого уже есть системность, работа с таблицами, отчётами, процессами и привычка видеть закономерности.",
+    description: "Подходит тем, у кого уже есть системность, таблицы, отчёты и привычка видеть закономерности.",
     tags: [
       { icon: LuBriefcase, label: "Смежный вход" },
-      { icon: LuClock3, label: "3-6 месяцев до старта" },
-      { icon: LuBadgeDollarSign, label: "Рынок уже понятен" },
+      { icon: LuClock3, label: "3-6 месяцев" },
+      { icon: LuBadgeDollarSign, label: "Понятный вход" },
     ],
   },
   {
     id: 2,
     badge: "Операции",
     title: "Координатор проектов / operations",
-    description: "Подходит тем, кто умеет держать сроки, договариваться с людьми, собирать задачи и не разваливаться в многозадачности.",
+    description: "Для тех, кто умеет держать сроки, людей и задачи под контролем.",
     tags: [
       { icon: LuBriefcase, label: "Сильные soft skills" },
       { icon: LuClock3, label: "Быстрый вход" },
-      { icon: LuBadgeDollarSign, label: "Много бизнес-ролей" },
+      { icon: LuBadgeDollarSign, label: "Много ролей" },
     ],
   },
   {
     id: 3,
     badge: "People",
     title: "Recruiter / HR coordinator",
-    description: "Реалистичный маршрут для тех, кто силён в коммуникации, организации, интервью и умеет быстро разбираться в людях и задачах.",
+    description: "Хороший маршрут для сильной коммуникации, организации и интервью.",
     tags: [
       { icon: LuBriefcase, label: "Коммуникационный профиль" },
-      { icon: LuClock3, label: "Вход через trainee/junior" },
-      { icon: LuBadgeDollarSign, label: "Понятная карьерная лестница" },
+      { icon: LuClock3, label: "Trainee / junior" },
+      { icon: LuBadgeDollarSign, label: "Понятный рост" },
     ],
   },
   {
     id: 4,
     badge: "Клиенты",
     title: "Customer success / account manager",
-    description: "Хорошо ложится на опыт сервиса, продаж, сопровождения и длительной работы с ожиданиями клиентов.",
+    description: "Подходит тем, у кого уже есть сервисный, клиентский или аккаунтский опыт.",
     tags: [
       { icon: LuBriefcase, label: "Переносимый клиентский опыт" },
-      { icon: LuClock3, label: "Можно стартовать быстро" },
-      { icon: LuBadgeDollarSign, label: "Много SaaS-ролей" },
-    ],
-  },
-  {
-    id: 5,
-    badge: "Digital",
-    title: "CRM / performance / content marketing",
-    description: "Подходит тем, кто хочет перейти в digital через аналитику, гипотезы, контент, воронку и работу с метриками.",
-    tags: [
-      { icon: LuBriefcase, label: "Вход через специализацию" },
-      { icon: LuClock3, label: "Нужны кейсы и практика" },
-      { icon: LuBadgeDollarSign, label: "Разные треки роста" },
+      { icon: LuClock3, label: "Быстрый старт" },
+      { icon: LuBadgeDollarSign, label: "SaaS и сервис" },
     ],
   },
 ] as const;

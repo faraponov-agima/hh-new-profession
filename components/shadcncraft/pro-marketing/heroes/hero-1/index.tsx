@@ -20,18 +20,16 @@ export function Hero1() {
 
         <div className="relative z-10 mx-auto flex h-full max-w-7xl items-end px-5 lg:px-8">
           <PageHeading className="max-w-3xl">
-            <PageHeadingTagline className="text-white/80">
+            <PageHeadingTagline className="border-white/20 bg-white/10 text-white backdrop-blur-sm">
               Карьерный переход с hh.ru
             </PageHeadingTagline>
             <PageHeadingTitle className="text-white">
-              Новая профессия не начинается с нуля, она начинается с понятного следующего шага
+              Перейти в новую профессию можно без ощущения, что вы начинаете с нуля
             </PageHeadingTitle>
             <PageHeadingBody className="text-white/78">
-              Чтобы перейти в новую роль, не обязательно стирать прошлый опыт и
-              собирать идеальную версию себя годами. Гораздо важнее выбрать
-              реалистичную цель, увидеть переносимые навыки и начать двигаться по
-              рынку короткими осмысленными итерациями. hh.ru помогает собрать
-              такой маршрут без лишнего хаоса.
+              Сначала нужно выбрать реалистичную роль, увидеть переносимые
+              навыки и сделать первый осмысленный шаг в рынок. hh.ru помогает
+              собрать этот переход в понятный план.
             </PageHeadingBody>
             <PageHeadingActions>
               <Button
