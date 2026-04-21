@@ -3,7 +3,7 @@ import { Benefits10 } from "@/components/shadcncraft/pro-marketing/benefits/bene
 import { Benefits13 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-13";
 import { Benefits5 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-5";
 import { Careers5 } from "@/components/shadcncraft/pro-marketing/careers/careers-5";
-import { CTA8 } from "@/components/shadcncraft/pro-marketing/cta/cta-8";
+import { CTA3 } from "@/components/shadcncraft/pro-marketing/cta/cta-3";
 import { Faqs4 } from "@/components/shadcncraft/pro-marketing/faqs/faqs-4";
 import { Footer1 } from "@/components/shadcncraft/pro-marketing/footers/footer-1";
 import { Hero2 } from "@/components/shadcncraft/pro-marketing/heroes/hero-2";
@@ -41,7 +41,7 @@ export default function Home() {
       </div>
 
       <div id="next-step">
-        <CTA8 />
+        <CTA3 />
       </div>
 
       <Footer1 />
