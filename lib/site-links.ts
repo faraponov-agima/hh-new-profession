@@ -6,7 +6,6 @@ export type SiteLink = {
 
 export const NAV_ITEMS: SiteLink[] = [
   { label: "Для кого", href: "#audience" },
-  { label: "Схема перехода", href: "#roadmap" },
   { label: "Где буксует", href: "#mistakes" },
   { label: "Роли", href: "#roles" },
   { label: "Истории", href: "#stories" },
@@ -17,7 +16,6 @@ export const FOOTER_SECTIONS: Array<{ title: string; links: SiteLink[] }> = [
     title: "Разделы",
     links: [
       { label: "Для кого это полезно", href: "#audience" },
-      { label: "Схема перехода", href: "#roadmap" },
       { label: "Что мешает переходу", href: "#mistakes" },
       { label: "Роли для старта", href: "#roles" },
       { label: "Истории перехода", href: "#stories" },

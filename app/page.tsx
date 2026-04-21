@@ -1,5 +1,3 @@
-import { TransitionRoadmapSection } from "@/components/transition-roadmap-section";
-import { Benefits10 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-10";
 import { Benefits13 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-13";
 import { Benefits5 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-5";
 import { Careers5 } from "@/components/shadcncraft/pro-marketing/careers/careers-5";
@@ -18,10 +16,6 @@ export default function Home() {
         <Benefits5 />
       </div>
 
-      <div id="roadmap">
-        <TransitionRoadmapSection />
-      </div>
-
       <div id="mistakes">
         <Benefits13 />
       </div>
@@ -33,8 +27,6 @@ export default function Home() {
       <div id="stories">
         <Testimonials10 />
       </div>
-
-      <Benefits10 />
 
       <div id="faq">
         <Faqs4 />

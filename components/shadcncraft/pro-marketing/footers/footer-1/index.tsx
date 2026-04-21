@@ -41,8 +41,8 @@ export function Footer1() {
             </div>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button render={<a href="#roadmap" />} nativeButton={false}>
-                План перехода
+              <Button render={<a href="#roles" />} nativeButton={false}>
+                Роли для старта
               </Button>
               <Button
                 variant="outline"
