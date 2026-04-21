@@ -1,5 +1,4 @@
 import { TransitionRoadmapSection } from "@/components/transition-roadmap-section";
-import { Banner10 } from "@/components/shadcncraft/pro-marketing/banners/banner-10";
 import { Benefits10 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-10";
 import { Benefits13 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-13";
 import { Benefits5 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-5";
@@ -7,15 +6,13 @@ import { Careers5 } from "@/components/shadcncraft/pro-marketing/careers/careers
 import { CTA8 } from "@/components/shadcncraft/pro-marketing/cta/cta-8";
 import { Faqs4 } from "@/components/shadcncraft/pro-marketing/faqs/faqs-4";
 import { Footer1 } from "@/components/shadcncraft/pro-marketing/footers/footer-1";
-import { Hero1 } from "@/components/shadcncraft/pro-marketing/heroes/hero-1";
+import { Hero2 } from "@/components/shadcncraft/pro-marketing/heroes/hero-2";
 import { Testimonials10 } from "@/components/shadcncraft/pro-marketing/testimonials/testimonials-10";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background">
-      <Hero1 />
-
-      <Banner10 />
+      <Hero2 />
 
       <div id="audience">
         <Benefits5 />
