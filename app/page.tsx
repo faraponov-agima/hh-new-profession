@@ -8,7 +8,7 @@ import { CTA8 } from "@/components/shadcncraft/pro-marketing/cta/cta-8";
 import { Faqs4 } from "@/components/shadcncraft/pro-marketing/faqs/faqs-4";
 import { Footer1 } from "@/components/shadcncraft/pro-marketing/footers/footer-1";
 import { Hero1 } from "@/components/shadcncraft/pro-marketing/heroes/hero-1";
-import { Testimonial11 } from "@/components/shadcncraft/pro-marketing/testimonials/testimonials-11";
+import { Testimonials10 } from "@/components/shadcncraft/pro-marketing/testimonials/testimonials-10";
 
 export default function Home() {
   return (
@@ -34,7 +34,7 @@ export default function Home() {
       </div>
 
       <div id="stories">
-        <Testimonial11 />
+        <Testimonials10 />
       </div>
 
       <Benefits10 />
