@@ -12,9 +12,9 @@ export function CTA3() {
         <div className="relative isolate overflow-hidden rounded-xl px-5 py-12 lg:px-16 lg:py-20">
           <div
             aria-hidden="true"
-            className="absolute inset-0 -z-10 bg-[url('/hh/lifestyle/lifestyle-5.jpg')] bg-cover bg-center bg-no-repeat"
+            className="absolute inset-0 -z-10 bg-[url('/hh/spotlight/spotlight-red-dark-1.jpg')] bg-cover bg-center bg-no-repeat"
           />
-          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-black/38" />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-black/24" />
 
           <div className="relative z-10 flex flex-col gap-3">
             <SectionHeading alignment="center">
