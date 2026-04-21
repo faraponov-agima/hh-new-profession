@@ -37,6 +37,7 @@ export function Hero1() {
               <Button
                 className="bg-white text-black hover:bg-white/90"
                 render={<a href="/files/hh-new-profession-checklist.txt" download />}
+                nativeButton={false}
               >
                 Скачать чек-лист перехода
               </Button>
@@ -44,6 +45,7 @@ export function Hero1() {
                 variant="outline"
                 className="border-white/30 bg-transparent text-white hover:bg-white/10 hover:text-white"
                 render={<a href="https://hh.ru/search/vacancy" />}
+                nativeButton={false}
               >
                 Смотреть вакансии на hh.ru
               </Button>

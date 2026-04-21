@@ -1,14 +1,14 @@
 import { TransitionRoadmapSection } from "@/components/transition-roadmap-section";
 import { Banner10 } from "@/components/shadcncraft/pro-marketing/banners/banner-10";
 import { Benefits10 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-10";
-import { Benefits12 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-12";
 import { Benefits13 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-13";
 import { Benefits5 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-5";
-import { BlogListing4 } from "@/components/shadcncraft/pro-marketing/blog-listings/blog-listing-4";
+import { Careers5 } from "@/components/shadcncraft/pro-marketing/careers/careers-5";
 import { CTA8 } from "@/components/shadcncraft/pro-marketing/cta/cta-8";
 import { Faqs4 } from "@/components/shadcncraft/pro-marketing/faqs/faqs-4";
 import { Footer1 } from "@/components/shadcncraft/pro-marketing/footers/footer-1";
 import { Hero1 } from "@/components/shadcncraft/pro-marketing/heroes/hero-1";
+import { Testimonial11 } from "@/components/shadcncraft/pro-marketing/testimonials/testimonials-11";
 
 export default function Home() {
   return (
@@ -29,12 +29,12 @@ export default function Home() {
         <Benefits13 />
       </div>
 
-      <div id="how-hh-helps">
-        <Benefits12 />
+      <div id="roles">
+        <Careers5 />
       </div>
 
-      <div id="directions">
-        <BlogListing4 />
+      <div id="stories">
+        <Testimonial11 />
       </div>
 
       <Benefits10 />
