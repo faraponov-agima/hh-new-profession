@@ -18,10 +18,11 @@ export function Progress2() {
         </ProgressItemHeader>
 
         <ProgressItemContent>
-          <ProgressItemTitle>Аудит</ProgressItemTitle>
+          <ProgressItemTitle>Выбрать роль, а не абстрактную мечту</ProgressItemTitle>
           <ProgressItemDescription>
-            Анализируем, как ИИ-боты воспринимают ваш сайт и сайты конкурентов,
-            выявляем точки роста.
+            Сначала полезно сузить переход до 1-2 конкретных профессий и
+            посмотреть реальные вакансии на hh.ru, чтобы понять задачи, уровень
+            входа и требования рынка.
           </ProgressItemDescription>
         </ProgressItemContent>
       </ProgressItem>
@@ -33,10 +34,11 @@ export function Progress2() {
         </ProgressItemHeader>
 
         <ProgressItemContent>
-          <ProgressItemTitle>Roadmap</ProgressItemTitle>
+          <ProgressItemTitle>Собрать мост из прошлого опыта</ProgressItemTitle>
           <ProgressItemDescription>
-            Составляем детальный план: технические правки, контент-стратегия и работа
-            с внешними ссылками.
+            Не обнулять себя, а выписать переносимые навыки, сильные задачи,
+            зрелость, ответственность и кейсы, которые уже работают в новой
+            профессиональной логике.
           </ProgressItemDescription>
         </ProgressItemContent>
       </ProgressItem>
@@ -48,9 +50,11 @@ export function Progress2() {
         </ProgressItemHeader>
 
         <ProgressItemContent>
-          <ProgressItemTitle>Внедрение</ProgressItemTitle>
+          <ProgressItemTitle>Закрыть только критичные gaps</ProgressItemTitle>
           <ProgressItemDescription>
-            Оптимизируем сайт, корректируем контент и усиливаем цифровой след бренда.
+            Не пытаться выучить всё заранее. Достаточно увидеть, чего не хватает
+            до первой целевой роли, и точечно закрыть это практикой, курсом,
+            pet-проектом или стажировкой.
           </ProgressItemDescription>
         </ProgressItemContent>
       </ProgressItem>
@@ -62,10 +66,11 @@ export function Progress2() {
         </ProgressItemHeader>
 
         <ProgressItemContent>
-          <ProgressItemTitle>Мониторинг</ProgressItemTitle>
+          <ProgressItemTitle>Идти короткими рыночными итерациями</ProgressItemTitle>
           <ProgressItemDescription>
-            Ежемесячно отслеживаем динамику упоминаний в ответах ИИ и вносим
-            корректировки для устойчивого роста.
+            Обновить резюме, начать откликаться, смотреть реакцию рынка и
+            корректировать подачу по факту, а не ждать момента, когда вы будто
+            бы станете готовы на 100%.
           </ProgressItemDescription>
         </ProgressItemContent>
       </ProgressItem>

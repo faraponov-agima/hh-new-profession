@@ -6,10 +6,10 @@ export type SiteLink = {
 
 export const NAV_ITEMS: SiteLink[] = [
   { label: "Для кого", href: "#audience" },
-  { label: "План перехода", href: "#guide" },
-  { label: "Где буксует", href: "#mistakes" },
-  { label: "Как помогает hh.ru", href: "#examples" },
-  { label: "FAQ", href: "#faq" },
+  { label: "План перехода", href: "#roadmap" },
+  { label: "Что мешает", href: "#mistakes" },
+  { label: "Как помогает hh.ru", href: "#how-hh-helps" },
+  { label: "Направления", href: "#directions" },
 ];
 
 export const FOOTER_SECTIONS: Array<{ title: string; links: SiteLink[] }> = [
@@ -17,9 +17,10 @@ export const FOOTER_SECTIONS: Array<{ title: string; links: SiteLink[] }> = [
     title: "Разделы",
     links: [
       { label: "Для кого это полезно", href: "#audience" },
-      { label: "План перехода", href: "#guide" },
-      { label: "Типовые стоп-факторы", href: "#mistakes" },
-      { label: "Как помогает hh.ru", href: "#examples" },
+      { label: "План перехода", href: "#roadmap" },
+      { label: "Что мешает переходу", href: "#mistakes" },
+      { label: "Как помогает hh.ru", href: "#how-hh-helps" },
+      { label: "Куда часто переходят", href: "#directions" },
       { label: "Частые вопросы", href: "#faq" },
     ],
   },

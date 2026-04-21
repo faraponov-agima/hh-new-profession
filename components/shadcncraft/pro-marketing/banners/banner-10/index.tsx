@@ -12,16 +12,13 @@ export function Banner10() {
   if (!isVisible) return null;
 
   return (
-    // To make the banner fixed, add classes like `fixed top-0 inset-x-0 z-50` to the container element
     <aside
       role="banner"
-      aria-label="Promotional banner"
+      aria-label="Контекстный баннер"
       className="w-full bg-muted py-4 text-muted-foreground"
     >
-      {/* Banner Container */}
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="flex flex-row items-start justify-between gap-5 lg:items-center lg:gap-9">
-          {/* Banner Content */}
           <div className="flex flex-1 flex-col gap-1 sm:flex-row sm:items-center sm:gap-2">
             <div className="flex items-start gap-1">
               <HugeiconsIcon
@@ -30,22 +27,20 @@ export function Banner10() {
               />
 
               <p className="text-pretty">
-                <span className="font-semibold">Почему это важно: </span>
-                ИИ-системы цитируют всего 3–5 источников на один запрос.{" "}
-                <a href="#contact" className="underline">
-                  Заказать экспресс-аудит
-                </a>
+                <span className="font-semibold">Важный сдвиг: </span>
+                переход в новую профессию чаще тормозит не нехватка мотивации, а
+                размытая цель и отсутствие связи между прошлым опытом и новой
+                ролью. <a href="#roadmap" className="underline">Посмотреть рабочую схему перехода</a>
               </p>
             </div>
           </div>
 
-          {/* Close Button */}
           <Button
             size="icon-sm"
             className="size-6 shrink-0 max-lg:-mt-1 max-lg:-mr-1"
             variant="ghost"
             onClick={() => setIsVisible(false)}
-            aria-label="Close banner"
+            aria-label="Закрыть баннер"
           >
             <HugeiconsIcon icon={Cancel01Icon} size={16} />
           </Button>

@@ -12,11 +12,14 @@ export function BlogListing4() {
     <section className="py-12 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 lg:gap-16 lg:px-8">
         <SectionHeading alignment="center" className="mx-auto w-full max-w-3xl">
-          <SectionHeadingTagline>Работодатели</SectionHeadingTagline>
-          <SectionHeadingTitle>Практика и инсайты для HR-специалистов: тренды, кейсы и рабочие подходы</SectionHeadingTitle>
+          <SectionHeadingTagline>Куда часто переходят</SectionHeadingTagline>
+          <SectionHeadingTitle>
+            Несколько реальных направлений, с которых часто начинают новый карьерный маршрут
+          </SectionHeadingTitle>
           <SectionHeadingBody>
-            Материалы о работе с ИИ, культуре компании, ускорении найма и
-            изменениях в трудовом законодательстве.
+            Это не исчерпывающий список, а скорее карта первых проверяемых
+            гипотез. Смысл не в том, чтобы выбрать «идеальную профессию», а в том,
+            чтобы найти роль, где ваши навыки уже могут дать точку входа.
           </SectionHeadingBody>
         </SectionHeading>
 
@@ -37,8 +40,13 @@ export function BlogListing4() {
             ))}
           </div>
 
-          <Button variant="outline" className="self-center max-sm:w-full" render={<a href="#search" />} nativeButton={false}>
-            Открыть поиск
+          <Button
+            variant="outline"
+            className="self-center max-sm:w-full"
+            render={<a href="https://hh.ru/search/vacancy" />}
+            nativeButton={false}
+          >
+            Открыть вакансии на hh.ru
           </Button>
         </div>
       </div>
@@ -49,66 +57,66 @@ export function BlogListing4() {
 const blogListings = [
   {
     id: 1,
-    title: "Как подготовить правила для работы с ИИ",
-    body: "Практический материал для компаний, где сотрудники уже используют ИИ и пора договориться о правилах.",
-    category: "Работодатели",
+    title: "Аналитика и работа с данными",
+    body: "Подходит тем, у кого уже есть системность, внимание к деталям, опыт работы с таблицами, отчётами или бизнес-логикой.",
+    category: "Направление",
     imageSrc: "/hh/lifestyle/lifestyle-2.jpg",
-    readTime: "5 мин",
+    readTime: "Стартовый трек",
     date: "Апрель 2026",
     authorName: "Редакция hh.ru",
     authorImageSrc: "/hh/portraits/portrait-5.jpg",
   },
   {
     id: 2,
-    title: "Как Т-Банк ускорил найм продактов",
-    body: "Кейс о том, как ускорить подбор продуктовых специалистов и не потерять качество оценки.",
-    category: "Работодатели",
+    title: "Координация проектов и operations",
+    body: "Хорошо ложится на опыт людей, которые умеют держать процессы, сроки, коммуникацию и не теряются в многозадачности.",
+    category: "Направление",
     imageSrc: "/hh/spotlight/spotlight-red-1.jpg",
-    readTime: "6 мин",
+    readTime: "Стартовый трек",
     date: "Апрель 2026",
     authorName: "Команда hh.ru",
     authorImageSrc: "/hh/portraits/portrait-6.jpg",
   },
   {
     id: 3,
-    title: "Как поддержать культуру компании в трудное время",
-    body: "О том, какие практики помогают сохранить командную культуру, когда рынок и процессы меняются слишком быстро.",
-    category: "Работодатели",
+    title: "HR, рекрутинг и people-направления",
+    body: "Естественный переход для тех, кто силён в коммуникации, интервью, оценке людей, организации и умеет держать много диалогов одновременно.",
+    category: "Направление",
     imageSrc: "/hh/object/object-2.jpg",
-    readTime: "7 мин",
+    readTime: "Стартовый трек",
     date: "Апрель 2026",
     authorName: "Эксперты hh.ru",
     authorImageSrc: "/hh/portraits/portrait-1.jpg",
   },
   {
     id: 4,
-    title: "Сможет ли ИИ научить руководителей мягким навыкам",
-    body: "Разбираем, зачем менеджерам эмоциональный интеллект и в чём может помочь нейросеть.",
-    category: "Работодатели",
+    title: "Customer success и аккаунтинг",
+    body: "Подходит тем, кто уже умеет работать с клиентами, ожиданиями, сервисом и долгими отношениями, но хочет перейти в более структурную роль.",
+    category: "Направление",
     imageSrc: "/hh/lifestyle/lifestyle-3.jpg",
-    readTime: "6 мин",
+    readTime: "Стартовый трек",
     date: "Апрель 2026",
     authorName: "Команда развития",
     authorImageSrc: "/hh/portraits/portrait-2.jpg",
   },
   {
     id: 5,
-    title: "Изменения в Трудовом кодексе в 2026 году",
-    body: "Что нового в оплате труда, пособиях, взносах и работе с особыми категориями сотрудников.",
-    category: "Работодатели",
+    title: "Маркетинг, CRM и digital-специализации",
+    body: "Частый маршрут для тех, кто хочет перейти в роли, где важны гипотезы, контент, аналитика, сегментация и работа с воронкой.",
+    category: "Направление",
     imageSrc: "/hh/object/object-3.jpg",
-    readTime: "8 мин",
+    readTime: "Стартовый трек",
     date: "Апрель 2026",
-    authorName: "Юридическая редакция",
+    authorName: "Карьерная редакция",
     authorImageSrc: "/hh/portraits/portrait-3.jpg",
   },
   {
     id: 6,
-    title: "Как МИФ закрывает вакансии, не выходя на рынок",
-    body: "Кейс о внутреннем найме и поиске сильных кандидатов внутри уже существующей аудитории компании.",
-    category: "Работодатели",
+    title: "Тестирование и quality assurance",
+    body: "Реалистичная точка входа для внимательных, аккуратных людей с сильной логикой, которым близка работа с качеством цифрового продукта.",
+    category: "Направление",
     imageSrc: "/hh/lifestyle/lifestyle-4.jpg",
-    readTime: "5 мин",
+    readTime: "Стартовый трек",
     date: "Апрель 2026",
     authorName: "Редакция hh.ru",
     authorImageSrc: "/hh/portraits/portrait-4.jpg",
