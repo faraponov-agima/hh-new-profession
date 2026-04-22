@@ -16,9 +16,7 @@ export function Hero2() {
         <TopNavigation5 />
       </div>
 
-      <section className="relative isolate overflow-hidden py-12 lg:py-20">
-        <BackgroundImage />
-
+      <section className="bg-background py-12 lg:py-20">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <PageHeading alignment="center" className="mx-auto w-full max-w-4xl py-10 lg:py-16">
             <PageHeadingTitle>
@@ -60,19 +58,6 @@ export function Hero2() {
         </div>
       </section>
     </>
-  );
-}
-
-function BackgroundImage() {
-  return (
-    <div className="pointer-events-none absolute inset-0 z-[-1] overflow-hidden" aria-hidden="true">
-      <img
-        src="/hh/spotlight/spotlight-red-1.jpg"
-        alt=""
-        className="absolute inset-0 size-full object-cover opacity-70"
-      />
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.72),rgba(255,255,255,0.94))]" />
-    </div>
   );
 }
 
